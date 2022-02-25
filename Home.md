@@ -15,7 +15,16 @@ Students involved                   ( git hub account)
 * Pau Fusco Zamora                      ( PauFusco)
 * Miguel Rojas Esquirol                 ( unsanfer89)
 
+***
 
 
 
 
+
+
+Index 
+1.  Genre
+2.  Technical profile
+3.  History of the game 
+
+***

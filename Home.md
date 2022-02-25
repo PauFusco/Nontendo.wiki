@@ -2,6 +2,7 @@ Welcome to the Nontendo wiki!
 
 * https://snk.fandom.com/wiki/Windjammers
 * https://en.wikipedia.org/wiki/Windjammers_(video_game)
+* https://www.moregameslike.com/arcade-pong/
 
 Windjammers is an elaborated flying disc game with elements of volleyball, handball and the video game Pong.
  
@@ -29,3 +30,4 @@ Index
 3.  History of the game 
 
 ***
+Genre 

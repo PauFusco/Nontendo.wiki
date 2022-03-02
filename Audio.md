@@ -15,4 +15,4 @@ Even though each character's SFX change, throwing the disc always gives always t
 * Wall rebound: The disc hits the wall.
 * Fast throw: Sound effect played when a perfect shot goes through the stage.
 * Disc hit: Played when the character hits the disc to throw it in the air and charge the special.
-* 
+* Slide: Played when the character slides.

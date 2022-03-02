@@ -9,3 +9,10 @@ The background music that started at the tutorial ends here, playing short audio
 
 ## Game Audio
 From game start to finish, Windjammers is filled with different sounds and music, since if you beat an enemy, it cycles to another, until you beat all the game's roster. Each character has its frases and sound effects for almost every action they realise.
+### General game sounds
+Even though each character's SFX change, throwing the disc always gives always the same sounds depending on the strength and speed. This is also the case for disc rebounds with walls. To summarize, the different audio queues are:
+* Throwing: The disc goes out of the characters hands.
+* Wall rebound: The disc hits the wall.
+* Fast throw: Sound effect played when a perfect shot goes through the stage.
+* Disc hit: Played when the character hits the disc to throw it in the air and charge the special.
+* 

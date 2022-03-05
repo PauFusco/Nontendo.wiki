@@ -1,1 +1,0 @@
- analysis of the game art mood (humoristic, sci-fi, …) along with concept art

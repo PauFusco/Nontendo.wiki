@@ -23,16 +23,19 @@ There are three levels of characters, begginer, medium and expert. Begginers hav
 
 ## Beach 
 There is a court which is representing a beach, it is the smallest court available of the six there are. This map is mainly made with yellou/brown/white colours to make it look like there is sand. Then the audience is dressed with beach clothes and the referee is dresses in a blue which is matching the colour of the frisbee. The colour has been chosen because it contrasts well with the background so you can see it easily. 
+
 ![Neo Geo NGCD - Windjammers Flying Power Disc - Beach](https://user-images.githubusercontent.com/99730510/156894927-af4e781d-fb5d-4ec9-b847-fa24011371cb.png)
 
 
 ## Lawn 
 Another court we have is called Lawn and it is the second largest court available. The colours which we see the most in this court is green, used to represent the grass from a field. In this map the frisbee is red, as before, because it contrasts with the green background. We see they always look for opposite colours for the background-frisbee. 
+
 ![Neo Geo NGCD - Windjammers Flying Power Disc - Lawn](https://user-images.githubusercontent.com/99730510/156894939-76cc723c-52d7-4aad-9ec2-2f054c29f014.png)
 
 
 ## Tiled 
 The second smallest court available is the Tiled court. This one is mainly blue and it is supposed to look like a blue wooden floor. The audience here is dressed in a more formal outfit than the audience in the Beach. The referee and frisbee here are matchig yellow. 
+
 ![Neo Geo NGCD - Windjammers Flying Power Disc - Lawn (1)](https://user-images.githubusercontent.com/99730510/156894948-4cecead3-f9df-4e4d-b929-8e117e53ab92.png)
 
 

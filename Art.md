@@ -1,5 +1,8 @@
 #  Art Style and mood
  analysis of the game art mood (humoristic, sci-fi, …) along with concept art
+## Concept art
+## Cover page
+## Characters
 
 # Sprites
 

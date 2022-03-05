@@ -1,4 +1,4 @@
-_This is focused on the sound design of the 1v1 mode. "Flyingdisc Bowling" and "Disc Throw" SFX are not included._
+_This is focused on the sound design of the 1v1 mode. "Flyingdisc Bowling" and "Disc Throw" modes' SFX are not included._
 ## Main Menu to Game Start
 ### Main Menu and Tutorial
 After opening the game we find out there is no main menu theme. The only sound played in this menu is when we enter credits and when we press start. After that, we enter a "tutorial" screen, which has its own music.
@@ -14,7 +14,8 @@ From game start to finish, Windjammers is filled with different sounds and music
 Every stage or field has its own music, making the experience different every time you get to the next game. It is important to note that the tension portrayed by the music increases for each stage the player completes, making the stakes higher and higher, giving a sense of achievement and increasing difficulty.
 ### General game sounds
 Even though each character's SFX change, throwing the disc always gives always the same sounds depending on the strength and speed. This is also the case for disc rebounds with walls. To summarize, the different audio queues are:
-* Throwing: The disc goes out of the character's hands.
+* Normal throw: The disc goes out of the character's hands.
+* High throw: The character throws an elevated disc.
 * Wall rebound: The disc hits the wall.
 * Barrier rebound: The disc hits a mid-stage barrier.
 * Fast throw: Sound effect played when a perfect shot goes through the stage.

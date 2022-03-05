@@ -7,7 +7,9 @@ We weren't able to find any concept art of the game.
 
 ## Cover page
 ![windjammersJW](https://user-images.githubusercontent.com/99730510/156893164-d22d0c47-4bf2-4d8d-bbe3-2e6232b869b5.jpg)
-This is the layout of the original box of the physical copyof the game. 
+This is the layout of the original box of the physical copy of the game. On the right we see what would be the from page. There there are three characters which are Korea, USA and Japan. They are in the Beach and two characters appear to be coming out of a flame which looks like a special shot that is different for evey character. 
+
+
 ## Characters
 ### Colours
 Every character there is in the game is made of mainly three colours, the colour of the skin and two different colours used in the characters clothes which are two colous from the flag oc the country he represents. 

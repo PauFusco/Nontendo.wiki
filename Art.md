@@ -17,6 +17,9 @@ Every character there is in the game is made of mainly three colours, the colour
 - The character from Italy, L. Biaggi has a red and green outfit.
 - The character from Korea, B. Yoo has a blue and white outfit. 
 
+![Sin título-1](https://user-images.githubusercontent.com/99730510/156895593-43b00afb-d57d-4a88-866b-4d9854aa31f6.png)
+
+
 ### Size
 There are three levels of characters, begginer, medium and expert. Begginers have more speed than power, medium characters have the same amount of speed and power and finally, experts have more power than speed. This traits of every character are represented in theis design. Beginers (Korea) are thinner characters, Medium (Italy) look ticker but still agile and Experts (USA) are represented as very muscular. 
 

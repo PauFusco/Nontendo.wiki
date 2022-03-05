@@ -27,4 +27,8 @@ Even though each character's SFX change, throwing the disc always gives always t
 _(The names are not official)_
 
 ### Character Sounds
-Every character has also different sound effects: Verbal queues and also different sounds for when they use special moves.
+Every character has also different sound effects. These vary from verbal queues to their special moves' SFX:
+* JAPAN:
+** Special:
+* KOREA:
+** Special:

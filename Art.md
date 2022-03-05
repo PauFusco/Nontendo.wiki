@@ -1,4 +1,6 @@
 #  Art Style and mood
+
+***
 The art techniques used in Windjammers are the common ones used in the 90 in sports arcade games. Windjammers is a pixelart game that uses vivid and bright colours to enhance the sense of action and to make the game more energetic, as it has to be because it is a sports game. The colours change troughout the game in the different courts and every character has its own set of colours that express somethig about them. 
 
 ## Concept art

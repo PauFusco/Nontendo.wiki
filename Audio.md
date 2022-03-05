@@ -20,6 +20,9 @@ Even though each character's SFX change, throwing the disc always gives always t
 * Disc hit: Played when the character hits the disc to throw it in the air and charge the special.
 * Disc damage: Played when a character is hit by the disc, leaving him/her unconscious for a brief moment.
 * Slide: Played when the character slides.
+* Floor fall: Played when the disc falls on the floor.
+
+_(The names are not official)_
 
 ### Character Sounds
 Every character has also different sound effects: Verbal queues and also different sounds for when they use special moves.

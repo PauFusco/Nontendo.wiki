@@ -2,7 +2,7 @@ _This is focused on the sound design of the 1v1 mode. "Flyingdisc Bowling" and "
 ***
 ## Main Menu to Game Start
 ### Main Menu and Tutorial
-After opening the game we find out there is no main menu theme. The only sound played in this menu is when we enter credits and when we press start. After that, we enter a "tutorial" screen, which has its own music.
+After opening the game we find out there is no main menu theme. The only sound played in this menu is when we enter credits and when we press start. After that, we enter a "tutorial" screen, which has its own music that carries from here to before the "game start" screen.
 ### Character select
 After that, we get to the character select, which still has the same audio playing behind. New sound effects are introduced, emphasizing different events: character selected, CPU character hovering (played every time the CPU puts its label on top of a character) and CPU character selected. The sound played when selecting a character is an audio queue specific to every character.
 ### Stage select

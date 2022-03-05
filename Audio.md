@@ -29,15 +29,21 @@ _(The names are not official)_
 
 ### Character Sounds
 Every character has also different sound effects. These vary from verbal queues to their special moves' SFX:
+
 JAPAN:
 * Special move:
+
 KOREA:
 * Special move:
+
 SPAIN:
 * Special move:
+
 ITALY:
 * Special move:
+
 USA:
 * Special move:
+
 GERMANY:
 * Special move:

@@ -15,14 +15,14 @@ Every stage or field has its own music, making the experience different every ti
 ### General game sounds
 Even though each character's SFX change, throwing the disc always gives always the same sounds depending on the strength and speed. This is also the case for disc rebounds with walls. To summarize, the different audio queues are:
 * Normal throw: The disc goes out of the character's hands.
-* High throw: The character throws an elevated disc.
-* Wall rebound: The disc hits the wall.
-* Barrier rebound: The disc hits a mid-stage barrier.
 * Fast throw: Sound effect played when a perfect shot goes through the stage.
-* Disc hit: Played when the character hits the disc to throw it in the air and charge the special.
+* High throw: The character throws an elevated disc.
+* Air flip: Played every time the disc does a 360 in the air. *********
+* Floor fall: Played when the disc falls on the floor.
+* Rebound: The disc hits a wall or barrier.
+* Disc smack: Played when the character hits the disc to throw it in the air in order to charge the special.
 * Disc damage: Played when a character is hit by the disc, leaving him/her unconscious for a brief moment.
 * Slide: Played when the character slides.
-* Floor fall: Played when the disc falls on the floor.
 
 _(The names are not official)_
 

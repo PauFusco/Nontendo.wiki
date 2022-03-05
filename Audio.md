@@ -1,4 +1,5 @@
 _This is focused on the sound design of the 1v1 mode. "Flyingdisc Bowling" and "Disc Throw" modes' SFX are not included._
+***
 ## Main Menu to Game Start
 ### Main Menu and Tutorial
 After opening the game we find out there is no main menu theme. The only sound played in this menu is when we enter credits and when we press start. After that, we enter a "tutorial" screen, which has its own music.
@@ -7,7 +8,7 @@ After that, we get to the character select, which still has the same audio playi
 ### Stage select
 Next, the stage selection is made at random, playing the same hovering sound when hovering the different stages and a queue specific to the stage selection.
 The background music that started at the tutorial ends here, playing short audio while presenting the two players, indicating the start of the game.
-
+***
 ## Game Audio
 From game start to finish, Windjammers is filled with different sounds and music, since if you beat an enemy, it cycles to another, until you beat all the game's roster. Each character has its phrases and sound effects for almost every action they realise.
 ### Stage music

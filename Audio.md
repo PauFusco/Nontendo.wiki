@@ -1,3 +1,4 @@
+_This is focused on the sound design of the 1v1 mode. "Bowling" and "Disc Throw" SFX are not included._
 ## Main Menu to Game Start
 ### Main Menu and Tutorial
 After opening the game we find out there is no main menu theme. The only sound played in this menu is when we enter credits and when we press start. After that, we enter a "tutorial" screen, which has its own music.

@@ -18,6 +18,7 @@ Even though each character's SFX change, throwing the disc always gives always t
 * Barrier rebound: The disc hits a mid-stage barrier.
 * Fast throw: Sound effect played when a perfect shot goes through the stage.
 * Disc hit: Played when the character hits the disc to throw it in the air and charge the special.
+* Disc damage: Played when a character is hit by the disc, leaving him/her unconscious for a brief moment.
 * Slide: Played when the character slides.
 
 ### Character Sounds

@@ -1,6 +1,6 @@
 ## Genre and similar games :
 
- Windjammers is a sport arcade game , where the games mechanics are mostly the same as Pong or air Hockey , where the players are constantly throwing the disc .  
+Windjammers is a sport arcade game, where the games mechanics are mostly the same as Pong or air Hockey, where the players are constantly throwing the disc.  
 
 ## Market positioning :
  
@@ -19,6 +19,6 @@ Windjammers was played in the platform Neo Geo , released on April 26 , 1990 , b
 ## History of the game :
 
 
-The first version of this game was launched in the Neo Geo as we stated before , but then on January 20 , 2022 a sequel was released by DotEmu for Playstation 4 and 5 , the Xbox series X, Switch and Stadia .
+The first version of this game was launched in the Neo Geo as we stated before , but then on January 20 , 2022 a sequel was released by DotEmu for Playstation 4 and 5 , the Xbox series X, Switch and Stadia.
 
 

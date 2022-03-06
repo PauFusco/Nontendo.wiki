@@ -38,4 +38,3 @@ Every character has also different sound effects. These vary from verbal queues 
 
 **USA:**
 * Special move:
-

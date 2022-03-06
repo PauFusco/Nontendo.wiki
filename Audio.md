@@ -73,3 +73,9 @@ Every character has also different sound effects. These vary from verbal queues 
 * Special move:
 
 **ANNOUNCER:**
+* Game start:
+* Game win:
+* Set win:
+* 1 point:
+* 1 point:
+* 1 point:

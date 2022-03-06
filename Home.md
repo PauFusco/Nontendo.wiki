@@ -1,10 +1,5 @@
 Welcome to the Nontendo wiki!
 
-* https://snk.fandom.com/wiki/Windjammers
-* https://en.wikipedia.org/wiki/Windjammers_(video_game)
-* https://www.moregameslike.com/arcade-pong/
-* https://www.spriters-resource.com/neo_geo_ngcd/windjammersflyingpowerdisc/?source=genre
-* https://windjammers.forumgaming.fr/t357-eng-windjammers-tutorial-for-beginners
 
 Windjammers is an elaborated flying disc game with elements of volleyball, handball and the video game Pong.
  
@@ -21,15 +16,15 @@ Students involved                   ( git hub account)
 
 ***
 
-
-
-
-
-
 Index 
 1.  Genre
 2.  Technical profile
 3.  History of the game 
 
 ***
-Genre 
+Resources Used:
+* https://snk.fandom.com/wiki/Windjammers
+* https://en.wikipedia.org/wiki/Windjammers_(video_game)
+* https://www.moregameslike.com/arcade-pong/
+* https://www.spriters-resource.com/neo_geo_ngcd/windjammersflyingpowerdisc/?source=genre
+* https://windjammers.forumgaming.fr/t357-eng-windjammers-tutorial-for-beginners

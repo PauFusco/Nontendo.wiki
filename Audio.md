@@ -31,10 +31,37 @@ _(The names are not official)_
 Every character has also different sound effects. These vary from verbal queues to their special moves' SFX:
 
 **KOREA:**
+* Character selected:
+* Victory:
+* Fast normal:
+* Before special:
+* Character damaged:
+* Fast special:
+* Normal special:
+* Rotating special:
+* Vertical special:
 * Special move:
 
 **ITALY:**
+* Character selected:
+* Victory:
+* Fast normal:
+* Before special:
+* Character damaged:
+* Fast special:
+* Normal special:
+* Rotating special:
+* Vertical special:
 * Special move:
 
 **USA:**
+* Character selected:
+* Victory:
+* Fast normal:
+* Before special:
+* Character damaged:
+* Fast special:
+* Normal special:
+* Rotating special:
+* Vertical special:
 * Special move:

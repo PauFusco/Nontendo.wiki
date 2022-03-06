@@ -1,4 +1,6 @@
 Welcome to the Nontendo wiki!
+# Nontendo Project 1: Windjammers
+![](https://cdn.discordapp.com/attachments/943100141127233599/949979310746386452/unknown.png)
 
 
 This is an arcade game where you compete versus another player or the CPU . To win you need to throw a frisbee into the enemy goal , you can choose between different players from different countries and each one with its special abilities .

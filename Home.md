@@ -12,7 +12,7 @@ This is an arcade game where you compete versus another player or the CPU . To w
 ## Students involved                  
 
 -Marc Fernández Vilamasana, 
-Github account: FerVil-03, **(Code & Quality Assurance)**.
+-Github account: FerVil-03, **(Code & Quality Assurance)**.
 
 -Oscar Escofet Fortet, 
 Gitbub account: **(Art & Design)**.

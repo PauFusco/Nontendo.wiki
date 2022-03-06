@@ -30,13 +30,7 @@ _(The names are not official)_
 ### Character SFX
 Every character has also different sound effects. These vary from verbal queues to their special moves' SFX:
 
-**JAPAN:**
-* Special move:
-
 **KOREA:**
-* Special move:
-
-**SPAIN:**
 * Special move:
 
 **ITALY:**
@@ -45,5 +39,3 @@ Every character has also different sound effects. These vary from verbal queues 
 **USA:**
 * Special move:
 
-**GERMANY:**
-* Special move:

@@ -23,16 +23,19 @@ TILED | ![](https://user-images.githubusercontent.com/99730051/156934113-d7be125
 
 ### Ingame SFX
 Even though each character's SFX change, throwing the disc always gives always the same sounds depending on the strength and speed. This is also the case for disc rebounds with walls. To summarize, the different audio queues are:
-* Normal throw: The disc goes out of the character's hands.
-* Fast throw: Sound effect played when a perfect shot goes through the stage.
-* High throw: The character throws an elevated disc.
-* Rotating throw: A character throws the disc with an effect.
-* Disc hit: Played when the character hits the disc. Depends on disc previous speed.
-* Air flip: Played every time the disc does a 360 in the air after a character smacks it.
-* Disc drop: Played when the disc falls on the floor.
-* Rebound: The disc hits a wall or barrier.
-* Slide: Played when the character slides.
-* Point: Played when a point is scored.
+* [Normal throw](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/1%20NORMAL%20THROW.wav): The disc goes out of the character's hands.
+* [Fast throw](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/2%20FAST%20THROW.wav): Sound effect played when a perfect shot goes through the stage.
+* [High throw](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/3%20HIGH%20THROW.wav): The character throws an elevated disc.
+* [Rotating throw](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/4%20ROTATING%20THROW.wav): A character throws the disc with an effect.
+* [Disc hit](): Played when the character hits the disc. Depends on disc previous speed.
+* [Air flip](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/6%20AIR%20FLIP.wav): Played every time the disc does a 360 in the air after a character smacks it.
+* [Disc drop](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/7%20DISC%20DROP.wav): Played when the disc falls on the floor.
+* [Rebound](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/8%20REBOUND.wav): The disc hits a wall or barrier.
+* [Slide](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/9%20SLIDE.wav): Played when the character slides.
+* [Point](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/10%20POINT.wav): Played when a point is scored.
+* [Set end applause](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/SET%20END%20APPLAUSE.wav): Played when a set ends.
+* [Game win applause](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/GAME%20WIN%20APPLAUSE.wav): Played when the player wins the 1v1.
+* [Game loose applause](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/SFX/GAME%20LOOSE%20APPLAUSE.wav): Played when the player looses the 1v1.
 
 _(The names are not official)_
 

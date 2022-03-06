@@ -1,5 +1,5 @@
 # Narrative:
-
+This game is a game without narrative. It is simply a 1v1 game where there is a winner and a loser.
 
 # Analysis of each level:
 This game has no levels but has different courts. Each court has a net in the middle that symmetrically separates the track in two. Each side is divided by rectangles like a tennis court with a total of five rectangles per side. Also outside the track you can find the public and the referee, and you can see the score and the remaining time.

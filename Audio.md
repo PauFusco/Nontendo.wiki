@@ -17,9 +17,9 @@ From game start to finish, Windjammers is filled with different sounds and music
 Every stage or field has its own music, making the experience different every time you get to the next game. It is important to note that the tension portrayed by the music increases for each stage the player completes, making the stakes higher and higher, giving a sense of achievement and increasing difficulty. The stages included are:
 | STAGE NAME | STAGE IMAGE | MUSIC LINK |
 | :-------------: | :-------------: | :-------------: |
-BEACH | ![](https://user-images.githubusercontent.com/99730051/156933616-e0b20910-372b-4d62-aa05-2ae8233cf687.png) | Content Cell
-LAWN | ![](https://user-images.githubusercontent.com/99730051/156934029-3e06a82f-ee7f-46f6-a5f6-b80ba7950f27.png) | Content Cell
-TILED | ![](https://user-images.githubusercontent.com/99730051/156934113-d7be125c-7fc2-4dff-93e8-cb0b79e6d08c.png) | Content Cell
+BEACH | ![](https://user-images.githubusercontent.com/99730051/156933616-e0b20910-372b-4d62-aa05-2ae8233cf687.png) | [MUSIC](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/STAGES/BEACH.ogg)
+LAWN | ![](https://user-images.githubusercontent.com/99730051/156934029-3e06a82f-ee7f-46f6-a5f6-b80ba7950f27.png) | [MUSIC](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/STAGES/LAWN.ogg)
+TILED | ![](https://user-images.githubusercontent.com/99730051/156934113-d7be125c-7fc2-4dff-93e8-cb0b79e6d08c.png) | [MUSIC](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/STAGES/TILED.ogg)
 
 ### Ingame SFX
 Even though each character's SFX change, throwing the disc always gives always the same sounds depending on the strength and speed. This is also the case for disc rebounds with walls. To summarize, the different audio queues are:

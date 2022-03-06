@@ -27,3 +27,5 @@ These are objects that determine the end of a play if they are hit, awarding poi
 To attack, players can do a normal or special frisbee throw.
 To defend, players can catch the frisbee, block the frisbee by making it fly and then catch it in an easier way, and players can also slide down the lane.
 Both to attack and defend, players can move around the track, but they can not move with the frisbee in hand.
+
+## Controls:

@@ -1,18 +1,20 @@
 Welcome to the Nontendo wiki!
 
 
-Windjammers is an elaborated flying disc game with elements of volleyball, handball and the video game Pong.
+This is an arcade game where you compete versus another player or the CPU . To win you need to throw a frisbee into the enemy goal , you can choose between different players from different countries and each one with its special abilities .
  
 
  ![windjammers gameplay jpg](https://user-images.githubusercontent.com/84281218/155701061-b4400800-80b9-460c-a739-01eb921e1eb8.jpg)
 
 
-Students involved                   ( git hub account)
-* Marc Fernandez Vilamasana             ( FerVil-03)
-* Jordi Salvadó Torres                   (jordi2222)
-* Oscar Escofet Fortet                     (OscarEscF)
-* Pau Fusco Zamora                      ( PauFusco)
-* Miguel Rojas Esquirol                 ( unsanfer89)
+Students involved                  
+
+-Mark Fernández Vilamasana , Github account :FerVil-03 , in charge of design except controls .
+-Oscar Escofet Fortet , Gitbub account : OscarEscF , in charge of UI and Sprites .
+-Pau Fusco Zamora , Github account : PauFusco , in charge of audio and controls .
+-Jordi Salavadó Torres , GIthub account : Jordi2222 , in charge of Art .
+-Miguel Rojas Esquirol ,Github account : unsanfer89 , in charge of the introduction and the general analysis .
+
 
 ***
 

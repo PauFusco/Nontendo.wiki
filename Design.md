@@ -15,7 +15,7 @@ In the game there are 4 types of objects, the characters, the frisbee, the field
 ## Character: 
 Each character has a first and last name, nationality, a recommendation on who should play them (a beginner, an intermediate or an expert), speed, power, two common super attacks and their own special attacks and obviously their sprites.
 
-# Frisbee: 
+## Frisbee: 
 The frisbee is always the same and has no features since all its movements are defined by how the character throws it or how it bounces off a modifier on the field.
 
 ## Field modifier: 

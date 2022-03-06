@@ -24,11 +24,10 @@ Even though each character's SFX change, throwing the disc always gives always t
 * Normal throw: The disc goes out of the character's hands.
 * Fast throw: Sound effect played when a perfect shot goes through the stage.
 * High throw: The character throws an elevated disc.
-* Disc smack: Played when the character hits the disc to throw it in the air in order to charge the special.
+* Disc hit: Played when the character hits the disc to throw it in the air in order to charge the special.
 * Air flip: Played every time the disc does a 360 in the air after a character smacks it.
 * Floor fall: Played when the disc falls on the floor.
 * Rebound: The disc hits a wall or barrier.
-* Disc damage: Played when a character is hit by the disc, leaving him/her unconscious for a brief moment.
 * Slide: Played when the character slides.
 
 _(The names are not official)_

@@ -40,7 +40,8 @@ Another court we have is called Lawn and it is the second largest court availabl
 ## Tiled 
 The second smallest court available is the Tiled court. This one is mainly blue and it is supposed to look like a blue wooden floor. The audience here is dressed in a more formal outfit than the audience in the Beach. The referee and frisbee here are matchig yellow. 
 
-![Neo Geo NGCD - Windjammers Flying Power Disc - Lawn (1)](https://user-images.githubusercontent.com/99730510/156894948-4cecead3-f9df-4e4d-b929-8e117e53ab92.png)
+![Neo Geo NGCD - Windjammers Flying Power Disc - Tiled](https://user-images.githubusercontent.com/99730510/156917471-20a94604-ec09-4308-920e-340e9d0c0057.png)
+
 
 
 # Sprites

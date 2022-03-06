@@ -76,18 +76,18 @@ Every character has also different sound effects. These vary from verbal queues 
 * [Special move SFX](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/USA/USA%20Special.wav)
 
 **ANNOUNCER:**
-* Game start:
-* Game win:
-* Set win:
-* Miss: 
-* 2 point:
-* 3 point:
-* 5 point:
-* Round 1:
-* Round 2:
-* Round 3:
-* Round 4:
-* Round 5:
-* Excelent game:
-* Congratulations:
-* Round of applause:
+* [Game start](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ANNOUNCER/VOICES/1%20GAME%20START.wav)
+* [Game win](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ANNOUNCER/VOICES/2%20GAME%20WIN.wav)
+* [Set win](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ANNOUNCER/VOICES/3%20SET%20WIN.wav)
+* [Miss](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ANNOUNCER/VOICES/4%20MISS.wav)
+* [2 point]()
+* [3 point]()
+* [5 point]()
+* [Round 1]()
+* [Round 2]()
+* [Round 3]()
+* [Round 4]()
+* [Round 5]()
+* [Excelent game](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ANNOUNCER/VOICES/13%20EXCELENT%20GAME.wav)
+* [Congratulations](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ANNOUNCER/VOICES/14%20CONGRATULATIONS.wav)
+* [Round of applause](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ANNOUNCER/VOICES/15%20APPLAUSE.wav)

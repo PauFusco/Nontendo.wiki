@@ -76,6 +76,10 @@ Every character has also different sound effects. These vary from verbal queues 
 * Game start:
 * Game win:
 * Set win:
-* 1 point:
-* 1 point:
-* 1 point:
+* 2 point:
+* 3 point:
+* 5 point:
+* Round 1:
+* Round 1:
+* Round 1:
+* Round 1:

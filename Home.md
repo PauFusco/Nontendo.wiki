@@ -13,7 +13,7 @@ This is an arcade game where you compete versus another player or the CPU . To w
 
 -Marc Fernández Vilamasana, Github account: FerVil-03, (Code & Design).
 
--Oscar Escofet Fortet, Gitbub account: (Art & Design).
+-Oscar Escofet Fortet, Gitbub account: **(Art & Design)**.
 
 -Pau Fusco Zamora, Github account: PauFusco, (Code & Quality Assurance).
 

@@ -10,9 +10,13 @@ This is an arcade game where you compete versus another player or the CPU . To w
 Students involved                  
 
 -Mark Fernández Vilamasana , Github account :FerVil-03 , in charge of design except controls .
+
 -Oscar Escofet Fortet , Gitbub account : OscarEscF , in charge of UI and Sprites .
+
 -Pau Fusco Zamora , Github account : PauFusco , in charge of audio and controls .
+
 -Jordi Salavadó Torres , GIthub account : Jordi2222 , in charge of Art .
+
 -Miguel Rojas Esquirol ,Github account : unsanfer89 , in charge of the introduction and the general analysis .
 
 

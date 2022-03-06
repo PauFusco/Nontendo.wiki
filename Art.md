@@ -46,4 +46,5 @@ The second smallest court available is the Tiled court. This one is mainly blue 
 
 # Sprites
 Here there are the sprites we could obtain from the backgrund, movements of each character, audience and referee. 
-https://github.com/PauFusco/Nontendo/tree/main/Pistas
+
+[Court Sprites](https://github.com/PauFusco/Nontendo/tree/main/Pistas)

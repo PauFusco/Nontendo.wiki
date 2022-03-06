@@ -19,12 +19,12 @@ Once you score a goal you will win 3 points that will be shown on screen with th
 ![pointsgoal](https://user-images.githubusercontent.com/99730368/156920508-63b15e9f-414e-48ab-ab9b-f1c0d1d2d2bb.png)
 
 ## **Font messages:**
-There are some messages that will appear on screen to convey certain information about the game. This messages are:
-     - Push Start
-     - P1 and P2 (player1 and player2)
-     - A personal punctuation system
-     - The level you’re in
-     - Your credit left
+There are some messages that will appear on screen to convey certain information about the game. This messages are:     
+- Push Start
+- P1 and P2 (player1 and player2)
+- A personal punctuation system
+- The level you’re in
+- Your credit left
 
 ![pushstart](https://user-images.githubusercontent.com/99730368/156920533-47ec8bbe-9033-4a3d-b94b-94c65e2110ff.png)
 

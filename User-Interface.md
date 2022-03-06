@@ -21,5 +21,7 @@ Once you score a goal you will win 3 points that will be shown on screen with th
       -Your credit left
 
 ![pushstart](https://user-images.githubusercontent.com/99730368/156920533-47ec8bbe-9033-4a3d-b94b-94c65e2110ff.png)
+![credits](https://user-images.githubusercontent.com/99730368/156921692-ee03c8df-b71f-4b81-869f-ffcf0d5de54f.png)
+![level](https://user-images.githubusercontent.com/99730368/156921700-4b78cbbb-6039-4ca7-9bf2-2f25c85d7c08.png)
 
 

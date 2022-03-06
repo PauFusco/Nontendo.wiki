@@ -8,7 +8,8 @@ After that, we get to the character select, which still has the same audio playi
 ### Stage select
 Next, the stage selection is made at random, playing the same hovering sound when hovering the different stages and a queue specific to the stage selection.
 The background music that started at the tutorial ends here, playing short audio while presenting the two players, indicating the start of the game.
-[Tutorial music]()
+
+[Tutorial music](https://github.com/PauFusco/Nontendo/blob/05bac4d58cb1adc91aeaed1c126425bc892d25da/Windjammers%20audio/MENU/TUTORIAL%20MUSIC.ogg)
 
 [Enter credit SFX](https://github.com/PauFusco/Nontendo/blob/a9751a1dc0a515024e56828f2d674a08fe587eba/Windjammers%20audio/MENU/ENTER%20CREDIT.wav)
 

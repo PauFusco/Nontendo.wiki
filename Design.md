@@ -38,5 +38,5 @@ To do a normal throw (Button A - "z" key) with a direction (Joystick/Arrows)
 To do a globe throw (Button B - "x" key) with a direction (Joystick/Arrows)
 
 ### While defending:
-- To slide on the track(Button A - "z" key) with a direction (Joystick/Arrows)
-- To block the disc (Button B - "x" key) with a direction (Joystick/Arrows)
+To slide on the track(Button A - "z" key) with a direction (Joystick/Arrows)
+To block the disc (Button B - "x" key) with a direction (Joystick/Arrows)

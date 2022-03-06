@@ -3,7 +3,7 @@ Welcome to the Nontendo wiki!
 ![](https://cdn.discordapp.com/attachments/943100141127233599/949979310746386452/unknown.png)
 
 ## Windjammers:
-This is an arcade game where you compete versus another player or the CPU . To win you need to throw a frisbee into the enemy goal , you can choose between different players from different countries and each one with its special abilities .
+This is an arcade game where you compete versus another player or the CPU . To win you need to throw a frisbee into the enemy goal , you can choose between different players from different countries and each one with its special abilities.
  
 
  ![windjammers gameplay jpg](https://user-images.githubusercontent.com/84281218/155701061-b4400800-80b9-460c-a739-01eb921e1eb8.jpg)

@@ -64,7 +64,7 @@ Every character has also different sound effects. These vary from verbal queues 
 * Special move:
 
 **USA:**
-* Character selected:
+* [Character selected](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/USA/VOICES/1%20SELECTED.wav)
 * Victory:
 * Fast normal:
 * Before special:

@@ -1,25 +1,25 @@
 Welcome to the Nontendo wiki!
-# Ñontendo Project 1: Windjammers
+## Ñontendo Project 1: Windjammers
 ![](https://cdn.discordapp.com/attachments/943100141127233599/949979310746386452/unknown.png)
 
-# Windjammers:
+## Windjammers:
 This is an arcade game where you compete versus another player or the CPU . To win you need to throw a frisbee into the enemy goal , you can choose between different players from different countries and each one with its special abilities .
  
 
  ![windjammers gameplay jpg](https://user-images.githubusercontent.com/84281218/155701061-b4400800-80b9-460c-a739-01eb921e1eb8.jpg)
 
 
-Students involved                  
+## Students involved                  
 
--Mark Fernández Vilamasana , Github account :FerVil-03 , in charge of design except controls .
+-Marc Fernández Vilamasana , Github account :FerVil-03 , in charge of design.
 
--Oscar Escofet Fortet , Gitbub account : OscarEscF , in charge of UI and Sprites .
+-Oscar Escofet Fortet , Gitbub account : OscarEscF , in charge of UI and Sprites.
 
--Pau Fusco Zamora , Github account : PauFusco , in charge of audio and controls .
+-Pau Fusco Zamora , Github account : PauFusco , in charge of audio.
 
--Jordi Salavadó Torres , GIthub account : Jordi2222 , in charge of Art .
+-Jordi Salavadó Torres , GIthub account : Jordi2222 , in charge of Art.
 
--Miguel Rojas Esquirol ,Github account : unsanfer89 , in charge of the introduction and the general analysis .
+-Miguel Rojas Esquirol ,Github account : unsanfer89 , in charge of the introduction and the general analysis.
 
 ![foto of the group](https://github.com/PauFusco/Nontendo/blob/main/WhatsApp%20Image%202022-03-05%20at%2013.35.08.jpeg)
 

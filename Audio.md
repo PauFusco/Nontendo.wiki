@@ -12,7 +12,11 @@ The background music that started at the tutorial ends here, playing short audio
 ## Game Audio
 From game start to finish, Windjammers is filled with different sounds and music, since if you beat an enemy, it cycles to another, until you beat all the game's roster. Each character has its phrases and sound effects for almost every action they realise.
 ### Stage music
-Every stage or field has its own music, making the experience different every time you get to the next game. It is important to note that the tension portrayed by the music increases for each stage the player completes, making the stakes higher and higher, giving a sense of achievement and increasing difficulty.
+Every stage or field has its own music, making the experience different every time you get to the next game. It is important to note that the tension portrayed by the music increases for each stage the player completes, making the stakes higher and higher, giving a sense of achievement and increasing difficulty. The stages included are:
+| STAGE IMAGE | MUSIC LINK |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 ### Ingame SFX
 Even though each character's SFX change, throwing the disc always gives always the same sounds depending on the strength and speed. This is also the case for disc rebounds with walls. To summarize, the different audio queues are:
 * Normal throw: The disc goes out of the character's hands.

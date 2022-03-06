@@ -4,8 +4,7 @@
 # Analysis of each level:
 This game has no levels but has different courts. Each court has a net in the middle that symmetrically separates the track in two. Each side is divided by rectangles like a tennis court with a total of five rectangles per side. Also outside the track you can find the public and the referee, and you can see the score and the remaining time.
 
-# Gameplay:
-## Mechanics:
+# Gameplay/Mechanics:
 All the levels are player versus player/cpu, so there can only be one winner. All levels have the same mechanics, beat the rival making points with a frisbee. The winner is the one who wins the most sets, to the best of three sets.
 Each set consists of 30 seconds where the two opponents must score the highest number of points. There are two ways to score points, getting the rival not to catch the frisbee, getting it to collide with the final part of the rival's lane, thus getting between 3 and 5 points, depending on which part it hits, and the frisbee falling into his track, but without reaching the end, getting two points.
 

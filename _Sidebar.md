@@ -1,4 +1,4 @@
-1. [General Analysis] (https://https://github.com/PauFusco/Nontendo/wiki/General-Analysis)
+1. [General Analysis](https://github.com/PauFusco/Nontendo/wiki/General-Analysis)
 2. [Design](https://github.com/PauFusco/Nontendo/wiki/Design)
 3. [UI](https://github.com/PauFusco/Nontendo/wiki/User-Interface)
 4. [Audio](https://github.com/PauFusco/Nontendo/wiki/Audio)

@@ -19,7 +19,7 @@ Students involved
 
 -Miguel Rojas Esquirol ,Github account : unsanfer89 , in charge of the introduction and the general analysis .
 
-https://github.com/PauFusco/Nontendo/blob/main/WhatsApp%20Image%202022-03-05%20at%2013.35.08.jpeg
+![foto of the group](https://github.com/PauFusco/Nontendo/blob/main/WhatsApp%20Image%202022-03-05%20at%2013.35.08.jpeg)
 
 
 ***

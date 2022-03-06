@@ -17,9 +17,12 @@ Students involved                   ( git hub account)
 ***
 
 Index 
-1.  Genre
-2.  Technical profile
-3.  History of the game 
+1- [General Analysis](https://github.com/PauFusco/Nontendo/wiki/General-Analysis)
+2- [Design](https://github.com/PauFusco/Nontendo/wiki/Design)
+3- [UI](https://github.com/PauFusco/Nontendo/wiki/User-Interface)
+4- [Audio](https://github.com/PauFusco/Nontendo/wiki/Audio)
+5- [Art](https://github.com/PauFusco/Nontendo/wiki/Art)
+
 
 ***
 Resources Used:

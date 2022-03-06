@@ -41,7 +41,7 @@ The game features different characters from 6 different countries: Germany, Spai
 ![España](https://user-images.githubusercontent.com/99730368/156941162-49328716-e0e0-4353-a86b-a3555cafe6cc.png)
 ![Alemaña](https://user-images.githubusercontent.com/99730368/156941174-0ecfa7d0-4be8-4729-8ab6-3a0d0bb59dba.png)
 ![Italia](https://user-images.githubusercontent.com/99730368/156941442-e66069fc-85de-4405-994c-d7a349d2181f.png)
-![Japon](https://user-images.githubusercontent.com/99730368/156941449-d2c9ab91-c3bf-409e-ac71-bbfc1f69d227.png)
 ![US](https://user-images.githubusercontent.com/99730368/156941453-c7b09541-8b0b-47ea-9ac6-8687790ac106.png)
 ![Inglaterra](https://user-images.githubusercontent.com/99730368/156941520-e7678a68-2f29-40d9-908a-532823296128.png)
+![Japon](https://user-images.githubusercontent.com/99730368/156941571-1be6df22-342c-4fdb-bc0c-8b63a131dd02.png)
 

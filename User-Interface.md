@@ -1,7 +1,7 @@
 ## **Timer**
 The timer appear at the top of the middle screen every game and counts the time remaining of each match.
 
-![spritetimer](https://user-images.githubusercontent.com/99730368/156920389-0db8086d-79ff-4bbd-8ec6-8dc852a8399b.png)
+![timersprite](https://user-images.githubusercontent.com/99730368/156940057-67eee865-f1cd-4864-b6eb-307f7698285e.png)
 
 ## **Points**
 At the beginning of each round a sprite will appear right at the middle of the screen showing the number of points each player has 

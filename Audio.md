@@ -8,7 +8,8 @@ After that, we get to the character select, which still has the same audio playi
 ### Stage select
 Next, the stage selection is made at random, playing the same hovering sound when hovering the different stages and a queue specific to the stage selection.
 The background music that started at the tutorial ends here, playing short audio while presenting the two players, indicating the start of the game.
-
+[Tutorial music]
+[Character selection SFX]
 ## Game Audio
 From game start to finish, Windjammers is filled with different sounds and music, since if you beat an enemy, it cycles to another, until you beat all the game's roster. Each character has its phrases and sound effects for almost every action they realise.
 ### Stage music

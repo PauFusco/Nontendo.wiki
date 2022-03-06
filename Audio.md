@@ -65,3 +65,5 @@ Every character has also different sound effects. These vary from verbal queues 
 * Rotating special:
 * Vertical special:
 * Special move:
+
+**ANNOUNCER:**

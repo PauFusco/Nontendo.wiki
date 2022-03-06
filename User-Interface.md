@@ -3,10 +3,6 @@ The timer appear at the top of the middle screen every game and counts the time 
 
 ![spritetimer](https://user-images.githubusercontent.com/99730368/156920389-0db8086d-79ff-4bbd-8ec6-8dc852a8399b.png)
 
-
-![timeremaining](https://user-images.githubusercontent.com/99730368/156920392-56b47f37-ba95-4ca5-98e8-9dc5ff861275.png)
-
-
 **Points**
 At the beginning of each round a sprite will appear right at the middle of the screen showing the number of points each player has 
 
@@ -24,6 +20,6 @@ Once you score a goal you will win 3 points that will be shown on screen with th
       -The level you’re in
       -Your credit left
 
-![numberfont](https://user-images.githubusercontent.com/99730368/156920519-28ae592d-7b21-4714-95b9-8f7b32b0415f.png)
+![pushstart](https://user-images.githubusercontent.com/99730368/156920533-47ec8bbe-9033-4a3d-b94b-94c65e2110ff.png)
 
 

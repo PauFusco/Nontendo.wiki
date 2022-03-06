@@ -8,16 +8,22 @@ This game has no levels but has different courts. Each court has a net in the mi
 ## Mechanics:
 All the levels are player versus player/cpu, so there can only be one winner. All levels have the same mechanics, beat the rival making points with a frisbee. The winner is the one who wins the most sets, to the best of three sets.
 Each set consists of 30 seconds where the two opponents must score the highest number of points. There are two ways to score points, getting the rival not to catch the frisbee, getting it to collide with the final part of the rival's lane, thus getting between 3 and 5 points, depending on which part it hits, and the frisbee falling into his track, but without reaching the end, getting two points.
+
 # Objects:
 In the game there are 4 types of objects, the characters, the frisbee, the field modifiers and the point identifiers.
+
 ## Character: 
 Each character has a first and last name, nationality, a recommendation on who should play them (a beginner, an intermediate or an expert), speed, power, two common super attacks and their own special attacks and obviously their sprites.
-#3 Frisbee: 
+
+# Frisbee: 
 The frisbee is always the same and has no features since all its movements are defined by how the character throws it or how it bounces off a modifier on the field.
+
 ## Field modifier: 
 There are two types of field modifiers, constant modifiers, such as walls, or unusual modifiers, such as mini walls that appear on the net, which are those that do not appear on all tracks. These modifiers affect the trajectory of the frisbee if the frisbee bounces on them.
+
 ## Point identifier: 
 These are objects that determine the end of a play if they are hit, awarding points depending on their position. Those that are at the corner award 5 points as they are harder to hit, and the others that are in the center only 3 points.
+
 # Actions
 To attack, players can do a normal or special frisbee throw.
 To defend, players can catch the frisbee, block the frisbee by making it fly and then catch it in an easier way, and players can also slide down the lane.

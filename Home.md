@@ -35,7 +35,7 @@ Index
 
 
 ***
-Resources Used:
+References:
 * https://snk.fandom.com/wiki/Windjammers
 * https://en.wikipedia.org/wiki/Windjammers_(video_game)
 * https://www.moregameslike.com/arcade-pong/

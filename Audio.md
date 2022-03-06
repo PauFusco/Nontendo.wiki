@@ -9,7 +9,8 @@ After that, we get to the character select, which still has the same audio playi
 Next, the stage selection is made at random, playing the same hovering sound when hovering the different stages and a queue specific to the stage selection.
 The background music that started at the tutorial ends here, playing short audio while presenting the two players, indicating the start of the game.
 [Tutorial music]
-[Character selection SFX]
+[Start button SFX]
+[Character selected SFX]
 ## Game Audio
 From game start to finish, Windjammers is filled with different sounds and music, since if you beat an enemy, it cycles to another, until you beat all the game's roster. Each character has its phrases and sound effects for almost every action they realise.
 ### Stage music
@@ -25,11 +26,13 @@ Even though each character's SFX change, throwing the disc always gives always t
 * Normal throw: The disc goes out of the character's hands.
 * Fast throw: Sound effect played when a perfect shot goes through the stage.
 * High throw: The character throws an elevated disc.
+* Rotating throw: A character throws the disc with an effect.
 * Disc hit: Played when the character hits the disc to throw it in the air in order to charge the special.
 * Air flip: Played every time the disc does a 360 in the air after a character smacks it.
 * Disc drop: Played when the disc falls on the floor.
 * Rebound: The disc hits a wall or barrier.
 * Slide: Played when the character slides.
+* Point: Played when a point is scored.
 
 _(The names are not official)_
 
@@ -76,10 +79,15 @@ Every character has also different sound effects. These vary from verbal queues 
 * Game start:
 * Game win:
 * Set win:
+* Miss: 
 * 2 point:
 * 3 point:
 * 5 point:
 * Round 1:
-* Round 1:
-* Round 1:
-* Round 1:
+* Round 2:
+* Round 3:
+* Round 4:
+* Round 5:
+* Excelent game:
+* Congratulations:
+* Round of applause:

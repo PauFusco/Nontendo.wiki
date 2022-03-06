@@ -52,16 +52,16 @@ Every character has also different sound effects. These vary from verbal queues 
 * Special move:
 
 **ITALY:**
-* Character selected:
-* Victory:
-* Fast normal:
-* Before special:
-* Character damaged:
-* Fast special:
-* Normal special:
-* Rotating special:
-* Vertical special:
-* Special move:
+* [Character selected](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/VOICES/1%20SELECTED.wav)
+* [Victory](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/VOICES/2%20VICTORY.wav)
+* [Fast normal](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/VOICES/3%20FAST%20NORMAL.wav)
+* [Before special](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/VOICES/4%20B4%20SPECIAL.wav)
+* [Character damaged](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/VOICES/5%20DAMAGE.wav)
+* [Fast special](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/VOICES/6%20FAST%20SPECIAL.wav)
+* [Normal special](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/VOICES/7%20NORMAL%20SPECIAL.wav)
+* [Rotating special](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/VOICES/8%20ROTATING%20SPECIAL.wav)
+* [Vertical special](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/VOICES/9%20VERTICAL%20SPECIAL.wav)
+* [Special move](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/ITALY/ITALY%20Special.wav)
 
 **USA:**
 * [Character selected](https://github.com/PauFusco/Nontendo/blob/a038ee01142954cfc52f552a34cf45444790d1c7/Windjammers%20audio/CHARACTER%20SFX/USA/VOICES/1%20SELECTED.wav)

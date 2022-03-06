@@ -11,7 +11,7 @@ This is an arcade game where you compete versus another player or the CPU . To w
 
 ## Students involved                  
 
--Marc Fernández Vilamasana , Github account: FerVil-03, in charge of design.
+-Marc Fernández Vilamasana, Github account: FerVil-03, in charge of design.
 
 -Oscar Escofet Fortet, Gitbub account: OscarEscF, in charge of UI and Sprites.
 

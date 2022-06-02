@@ -12,19 +12,16 @@ This is an arcade game where you compete versus another player or the CPU . To w
 ## Students involved                  
 
 -Marc Fernández Vilamasana, 
-* Github account: [FerVil-03](https://github.com/FerVil-03), **(Code & Quality Assurance)**.
+* Github account: [FerVil-03](https://github.com/FerVil-03), **(Quality Assurance)**.
 
 -Oscar Escofet Fortet, 
-* Gitbub account: [OscarEscF](https://github.com/OscarEscF), **(Art & Design)**.
+* Gitbub account: [OscarEscF](https://github.com/OscarEscF), **(Code)**.
 
 -Pau Fusco Zamora, 
-* Github account: [PauFusco](https://github.com/PauFusco), **(Code Expert)**.
-
--Jordi Salavadó Torres, 
-* Github account: [Jordi2222](https://github.com/Jordi2222), **(Art & Design)**.
+* Github account: [PauFusco](https://github.com/PauFusco), **(Code & Management)**.
 
 -Miguel Rojas Esquirol, 
-* Github account: [unsanfer89](https://github.com/unsanfer89), **(Management)**.
+* Github account: [unsanfer89](https://github.com/unsanfer89), **(Art & Design)**.
 
 ![foto of the group](https://github.com/PauFusco/Nontendo/blob/main/WhatsApp%20Image%202022-03-05%20at%2013.35.08.jpeg)
 
